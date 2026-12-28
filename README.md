@@ -14,21 +14,21 @@ Maintaining a popular open-source project means doing the same investigative wor
 
 A maintainer leaves a comment on an issue:
 
-> `@ryan-gh-bot please reproduce`
+> `@os-maintainer-bot please reproduce`
 
 Within ~30 seconds the bot reacts with 👀 on the comment to acknowledge it saw the request. Some minutes later it posts a structured comment titled `[Reproduced]` (or `[Not reproduced]`) describing exactly what it did, what it observed, and what that means for the original report.
 
 Or:
 
-> `@ryan-gh-bot please fix`
+> `@os-maintainer-bot please fix`
 
 The bot investigates, writes the fix on a branch in its own fork, runs the project's pre-commit checks, runs the affected tests, commits with a DCO sign-off, and opens a cross-repo pull request linked to the original issue.
 
 Or, on that pull request, on a specific line of the diff:
 
-> `@ryan-gh-bot why are we removing this?`
+> `@os-maintainer-bot why are we removing this?`
 
-The bot reacts with 👀 on the maintainer's review comment and replies inline in the same review thread — conversationally, no formal title, no bot-flavored footer — explaining its reasoning. If the maintainer follows up with `@ryan-gh-bot please update it`, the bot pushes a follow-up commit to the same PR branch and confirms with the new commit's SHA.
+The bot reacts with 👀 on the maintainer's review comment and replies inline in the same review thread — conversationally, no formal title, no bot-flavored footer — explaining its reasoning. If the maintainer follows up with `@os-maintainer-bot please update it`, the bot pushes a follow-up commit to the same PR branch and confirms with the new commit's SHA.
 
 The defining characteristic is that the bot is a *participant*, not a notification source. It reads thread context, defers to maintainer corrections, and revises its own work when asked.
 
